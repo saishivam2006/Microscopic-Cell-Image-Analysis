@@ -1,0 +1,2 @@
+available,pixel_tp,pixel_fp,pixel_fn,pixel_iou,pixel_dice,pixel_precision,pixel_recall,pixel_f1,ground_truth_objects,predicted_objects,matched_objects,object_precision,object_recall,object_f1,matched_object_mean_iou,object_match_iou_threshold
+True,4024,102,1691,0.691765514870208,0.8178030687938218,0.9752787203102278,0.7041119860017497,0.8178030687938218,27,19,15,0.7894736842105263,0.5555555555555556,0.6521739130434783,0.7376452719965426,0.5
